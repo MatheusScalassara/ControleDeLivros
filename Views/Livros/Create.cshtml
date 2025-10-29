@@ -1,0 +1,32 @@
+﻿@model ControleDeLivros.Models.Livros
+
+<h1>Novo Livro</h1>
+
+<div class="col-6">
+	<form asp-action="Create" method="post">
+		<div class="form-group">
+			<label asp-for="Titulo" class="control-label">Título</label>
+			<input asp-for="Titulo" class="form-control" />
+			<span asp-validation-for="Titulo" class="text-danger"></span>
+		</div>
+		<div class="form-group">
+			<label asp-for="Autor" class="control-label">Autor</label>
+			<input asp-for="Autor" class="form-control" />
+			<span asp-validation-for="Autor" class="text-danger"></span>
+		</div>
+		<div class="form-group">
+			<label asp-for="AnoPublicacao" class="control-label">Ano de Publicação</label>
+			<input asp-for="AnoPublicacao" class="form-control" />
+			<span asp-validation-for="AnoPublicacao" class="text-danger"></span>
+		</div>
+		<div class="form-group">
+			<label asp-for="Estoque" class="control-label">Estoque</label>
+			<input asp-for="Estoque" class="form-control" />
+			<span asp-validation-for="Estoque" class="text-danger"></span>
+		</div>
+		<div class="form-group">
+			<input type="submit" value="Salvar" class="btn btn-primary" />
+			<a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+		</div>
+	</form>
+</div>
